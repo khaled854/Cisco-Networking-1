@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cisco Networking Skills</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        header {
+            background: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #1e293b;
+            border-radius: 10px;
+        }
+        h2 {
+            border-bottom: 1px solid #334155;
+            padding-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .note {
+            color: #fbbf24;
+            font-weight: bold;
+        }
+        code {
+            background: #020617;
+            padding: 2px 6px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cisco Networking Fundamentals (ENCOR 350-401)</h1>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Overview</h2>
+        <p>
+            I have hands-on knowledge of Cisco networking basics including router configuration,
+            CLI modes, remote access protocols, and secure communication using SSH.
+        </p>
+    </section>
+
+    <section>
+        <h2>Cisco CLI Modes</h2>
+        <ul>
+            <li>User EXEC Mode (router&gt;)</li>
+            <li>Privileged EXEC Mode (router#)</li>
+            <li>Global Configuration Mode (configure terminal)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Basic Commands</h2>
+        <ul>
+            <li><code>hostname</code> → set device name</li>
+            <li><code>show running-config</code> → display router configuration</li>
+            <li><code>show ip interface brief</code> → view interface status</li>
+            <li><code>show ?</code> → list available commands</li>
+            <li><code>reload</code> → restart device</li>
+            <li><code>exit</code> → move between modes</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Configuration Commands</h2>
+        <ul>
+            <li><code>interface g0/0</code> → enter interface configuration</li>
+            <li><code>ip address</code> → assign IP address</li>
+            <li><code>no</code> → remove configuration</li>
+            <li><code>do</code> → execute privileged commands from config mode</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Password & Security</h2>
+        <ul>
+            <li><code>enable password</code> → set privileged password</li>
+            <li><code>enable secret</code> → encrypted password (recommended)</li>
+            <li><code>service password-encryption</code> → encrypt plain passwords</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Telnet Configuration</h2>
+        <ul>
+            <li><code>line vty 0 4</code> → configure virtual terminals</li>
+            <li><code>password</code> + <code>login</code> → enable access</li>
+        </ul>
+        <p class="note">⚠ Telnet is insecure because it sends data in plain text.</p>
+    </section>
+
+    <section>
+        <h2>SSH Configuration (Secure)</h2>
+        <ul>
+            <li><code>ip domain-name</code></li>
+            <li><code>crypto key generate rsa</code></li>
+            <li><code>username + password</code></li>
+            <li><code>login local</code></li>
+            <li><code>transport input ssh</code></li>
+        </ul>
+        <p class="note">✔ SSH is recommended over Telnet due to encryption.</p>
+    </section>
+
+    <section>
+        <h2>Network Testing</h2>
+        <ul>
+            <li><code>ping -t</code> → test connectivity (Windows)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Key Concepts</h2>
+        <ul>
+            <li>Router configuration and management</li>
+            <li>Remote access protocols (Telnet vs SSH)</li>
+            <li>CLI-based networking</li>
+            <li>Basic security practices</li>
+        </ul>
+    </section>
+
+</div>
+
+</body>
+</html>
